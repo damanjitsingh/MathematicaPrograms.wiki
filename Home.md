@@ -15,3 +15,5 @@ Some information that comes handy in my day to day job.The information in this p
 *dblinktest machine details: IP address is 10.130.229.68
 username: wolfram
 passwd: wolfram
+
+*Location of main test run script https://cvs.wolfram.com/viewvc/sqa/testing/scripts/runsuites.pl
