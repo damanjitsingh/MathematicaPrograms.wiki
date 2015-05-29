@@ -17,3 +17,9 @@ username: wolfram
 passwd: wolfram
 
 *Location of main test run script https://cvs.wolfram.com/viewvc/sqa/testing/scripts/runsuites.pl
+
+New Services credentials:
+Push bullet: testwolfram5@gmail.com
+
+Flicker: testwolfram13@yahoo.com,mathematica
+
