@@ -21,5 +21,5 @@ passwd: wolfram
 New Services credentials:
 Push bullet: testwolfram5@gmail.com
 
-Flicker: testwolfram13@yahoo.com,mathematica
+Flicker: testwolfram13@yahoo.com,testwoflram1@yahoo.com,mathematica
 
