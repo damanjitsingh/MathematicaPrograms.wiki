@@ -32,4 +32,6 @@ ApiKey->AIzaSyCQmstbHU8GMV-lKSjbeHQivwrfHMNsxKE
 SearchEngine ID->014355051191020279282:utiowyqse-g
 
 BingSearch: testwolfram1@gmail.com(mathematica1)
+Primary Account Key	CKg+H0VQLQm2XLEiZ2xDO/QRqe3v/TiGcriPMKeFspM
+Customer ID	e1406546-36d6-491d-aff1-f66fb722a877
 ********************************************************************
