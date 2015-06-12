@@ -18,10 +18,18 @@ passwd: wolfram
 
 *Location of main test run script https://cvs.wolfram.com/viewvc/sqa/testing/scripts/runsuites.pl
 
+********************************************************************
 New Services credentials:
 Push bullet: testwolfram5@gmail.com
 
 Flicker: testwolfram13@yahoo.com,testwoflram1@yahoo.com,mathematica
 
-Twilio:testwolfram1@gmail.com(Mathematica1)
+Twilio: testwolfram1@gmail.com(Mathematica1)
 Twilio number: +1 (515) 337-0829
+
+GoogleCustomSearch: testwolfram1@gmail.com(mathematica1)
+ApiKey->AIzaSyCQmstbHU8GMV-lKSjbeHQivwrfHMNsxKE
+SearchEngine ID->014355051191020279282:utiowyqse-g
+
+BingSearch: testwolfram1@gmail.com(mathematica1)
+********************************************************************
