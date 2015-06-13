@@ -36,3 +36,7 @@ Primary Account Key	CKg+H0VQLQm2XLEiZ2xDO/QRqe3v/TiGcriPMKeFspM
 
 Customer ID	e1406546-36d6-491d-aff1-f66fb722a877
 ********************************************************************
+Factual:testwolfram1@gmail.com(mathematica1)
+OAuth Key MjghbVfRTZLVTCpknEL9JuaGDcOEoREqbhS02uXq
+OAuth Secret H01Z14cqExHKRiwFbB3l8pVqQ3rSb7tTzmaRvR2m
+
