@@ -49,3 +49,4 @@ Mixpanel:testwolfram1@gmail.com(mathematica1)
 "apisecret" -> "3c26bd96706bb84c3bd8defce4e7195a"
 ********************************************************************
 MailChimp:testwolfram1@gmail.com(Mathematica@1)
+api key: a9e8596264c197a5987dce0dc388c99d-us11
