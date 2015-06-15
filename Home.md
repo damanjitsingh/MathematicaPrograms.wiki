@@ -43,3 +43,9 @@ OAuth Secret H01Z14cqExHKRiwFbB3l8pVqQ3rSb7tTzmaRvR2m
 OpenPHACTS:testwolfram1@gmail.com(mathematica1)
 AppId: eaacd9b0
 auth key: 4c3d5d963f99666a5b1724a9733673d6
+********************************************************************
+Mixpanel:testwolfram1@gmail.com(mathematica1)
+"api_key" -> "e792b2b204d2935fd88e2a9e6091e80e"
+"apisecret" -> "3c26bd96706bb84c3bd8defce4e7195a"
+********************************************************************
+MailChimp:testwolfram1@gmail.com(Mathematica@1)
