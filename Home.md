@@ -50,3 +50,7 @@ Mixpanel:testwolfram1@gmail.com(mathematica1)
 ********************************************************************
 MailChimp:testwolfram1@gmail.com(Mathematica@1)
 api key: a9e8596264c197a5987dce0dc388c99d-us11
+********************************************************************
+Microsoft Translater
+Primary Account Key	CKg+H0VQLQm2XLEiZ2xDO/QRqe3v/TiGcriPMKeFspM
+Customer ID	e1406546-36d6-491d-aff1-f66fb722a877
