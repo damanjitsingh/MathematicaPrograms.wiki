@@ -52,5 +52,5 @@ MailChimp:testwolfram1@gmail.com(Mathematica@1)
 api key: a9e8596264c197a5987dce0dc388c99d-us11
 ********************************************************************
 Microsoft Translater
-Primary Account Key	CKg+H0VQLQm2XLEiZ2xDO/QRqe3v/TiGcriPMKeFspM
-Customer ID	e1406546-36d6-491d-aff1-f66fb722a877
+Primary Account Key	KavtSISFZbu9ZoahlgqTrNDBFc5zxdTH4sdM3aRyqnM
+Customer ID	7b860872-d72b-4ae6-98aa-9c9f344300db
