@@ -48,7 +48,7 @@ Mixpanel:testwolfram1@gmail.com(mathematica1)
 "api_key" -> "e792b2b204d2935fd88e2a9e6091e80e"
 "apisecret" -> "3c26bd96706bb84c3bd8defce4e7195a"
 ********************************************************************
-MailChimp:testwolfram1@gmail.com(Mathematica@1)
+MailChimp:UserName:testwolfram(Mathematica@1)
 api key: a9e8596264c197a5987dce0dc388c99d-us11
 ********************************************************************
 Microsoft Translater
