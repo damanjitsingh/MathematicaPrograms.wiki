@@ -31,10 +31,13 @@ GoogleCustomSearch: testwolfram1@gmail.com(mathematica1)
 ApiKey->AIzaSyCQmstbHU8GMV-lKSjbeHQivwrfHMNsxKE
 SearchEngine ID->014355051191020279282:utiowyqse-g
 
-BingSearch: testwolfram1@gmail.com(Mathematica@1)
+BingSearch: 
+Account1
+testwolfram1@gmail.com(Mathematica@1)
 Primary Account Key	CKg+H0VQLQm2XLEiZ2xDO/QRqe3v/TiGcriPMKeFspM
-
 Customer ID	e1406546-36d6-491d-aff1-f66fb722a877
+Account2
+testwolfram13@gmail.com(mathematica1)
 ********************************************************************
 Factual:testwolfram1@gmail.com(mathematica1)
 OAuth Key MjghbVfRTZLVTCpknEL9JuaGDcOEoREqbhS02uXq
