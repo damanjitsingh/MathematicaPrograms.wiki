@@ -65,4 +65,6 @@ Customer ID	bMAx1ZGodTBK4Acf1/k4IQ2WURB7HF+/MChHD8ZzfIE=
 googleplus: testwolfram[1-6]@gmail.com(mathematica[1-6])
 ********************************************************************
 Instagram: username: testwolfram1(mathematica1)
-
+***********************************************************
+login: connecteddevicestest@gmail.com
+password: Tetg4MYi
