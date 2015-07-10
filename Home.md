@@ -68,3 +68,10 @@ Instagram: username: testwolfram1(mathematica1)
 ***********************************************************
 login: connecteddevicestest@gmail.com
 password: Tetg4MYi
+*****************************************
+checking jlink logs
+In[4]:= Needs["JLink`"]
+
+In[5]:= JLink`ShowJavaConsole[]
+then setting debug option to true
+sm = SendMail["This is the Body", "Debug" -> True, "Password" -> None]
