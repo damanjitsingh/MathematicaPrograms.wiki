@@ -78,7 +78,7 @@ sm = SendMail["This is the Body", "Debug" -> True, "Password" -> None]
 ***************************************
 Configuring linux machine for RLink:
 * ->Install libg2c0_3.4.6-6ubuntu5_amd64 library on machine using force install
-sudo dpkg -i --force-all libg2c0_3.4.6-6ubuntu5_amd64.deb
+`sudo dpkg -i --force-all libg2c0_3.4.6-6ubuntu5_amd64.deb`
 * ->some machines running old ubuntu installation like carbon may not have dpkg already installed.So we need to ex-plicitly install dpkg using following command.
-sudo yum install dpkg
-sudo dpkg --clear-avail
+`sudo yum install dpkg`
+`sudo dpkg --clear-avail`
