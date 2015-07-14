@@ -73,7 +73,8 @@ checking jlink logs
 `In[4]:= Needs["JLink`"]`  
 `In[5]:= JLink`ShowJavaConsole[]`  
 then setting debug option to true  
-`sm = SendMail["This is the Body", "Debug" -> True, "Password" -> None]`
+`sm = SendMail["This is the Body", "Debug" -> True, "Password" -> None]`  
+[SendMail configuration]  
 ***************************************
 Configuring linux machine for RLink:
 * ->Install libg2c0_3.4.6-6ubuntu5_amd64 library on machine using force install.  
