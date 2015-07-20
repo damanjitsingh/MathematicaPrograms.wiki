@@ -66,6 +66,9 @@ googleplus: testwolfram[1-6]@gmail.com(mathematica[1-6])
 ********************************************************************
 Instagram: username: testwolfram1(mathematica1)
 ***********************************************************
+Py-Stackexchange explorer:http://stackapps.com/apps/oauth/view/5238
+apikey:BzzbN)7B)ntqAuVPLP3f)w((
+*****************************************
 login: connecteddevicestest@gmail.com
 password: Tetg4MYi
 *****************************************
