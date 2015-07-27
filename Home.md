@@ -84,7 +84,7 @@ Configuring linux machine for RLink:
 `sudo dpkg -i --force-all libg2c0_3.4.6-6ubuntu5_amd64.deb`
 * ->some machines running old ubuntu installation like carbon may not have dpkg already installed.So we need to ex-plicitly install dpkg using following command.  
 `sudo yum install dpkg`  
-`sudo dpkg --clear-avail`
+`sudo dpkg --clear-avail`  
 ***************************************  
 Latest workbench path  
 http://buildmonitor.wolfram.com/download?__loop__=Y
