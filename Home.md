@@ -65,7 +65,11 @@ Customer ID	bMAx1ZGodTBK4Acf1/k4IQ2WURB7HF+/MChHD8ZzfIE=
 googleplus: testwolfram[1-6]@gmail.com(mathematica[1-6])
 ********************************************************************
 Instagram: username: testwolfram1(mathematica1)
-***********************************************************
+***********************************************************  
+Google Analytics
+Email: wolframconnecteddevices@gmail.com  
+Password: uIiDKC3S  
+********************************************************************  
 Py-Stackexchange explorer:http://stackapps.com/apps/oauth/view/5238
 apikey:BzzbN)7B)ntqAuVPLP3f)w((
 *****************************************
@@ -87,4 +91,4 @@ Configuring linux machine for RLink:
 `sudo dpkg --clear-avail`  
 ***************************************  
 Latest workbench path  
-http://buildmonitor.wolfram.com/download?__loop__=Y
+http://buildmonitor.wolfram.com/download?__loop__=Y 
