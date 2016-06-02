@@ -68,8 +68,13 @@ Instagram: username: testwolfram1(mathematica1)
 ***********************************************************  
 Google Analytics
 Email: wolframconnecteddevices@gmail.com  
-Password: uIiDKC3S  
-********************************************************************  
+Password: uIiDKC3S
+********************************************************************
+Reddit
+username: testwolfram
+email: testwolfram1@gmail.com
+password: mathematica1  
+********************************************************************
 Py-Stackexchange explorer:http://stackapps.com/apps/oauth/view/5238
 apikey:BzzbN)7B)ntqAuVPLP3f)w((
 *****************************************
